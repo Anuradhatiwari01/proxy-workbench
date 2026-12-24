@@ -1,0 +1,29 @@
+name: Probe of the local exchange
+on:
+  push:
+    branches: [ci/probe2]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        load: [0]
+        part: [a, b]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with: {persist-credentials: false}
+      - run: |
+          /usr/bin/python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --quiet --only-binary=:all: --requirement requirements.txt
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --silent --show-error --location --retry 2 --output mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1.19.35.gz
+          curl --fail --silent --show-error --location --retry 2 --output sing-box.tar.gz https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-amd64.tar.gz
+          gunzip mihomo.gz && tar xzf sing-box.tar.gz && cp sing-box-*/sing-box ./sing
+      - run: |
+          REPO="$GITHUB_WORKSPACE" "$RUNNER_TEMP/venv/bin/python" -B tools-probe/hang.py "$RUNNER_TEMP/mihomo" "$RUNNER_TEMP/sing" 1200 ${{ matrix.load }}
