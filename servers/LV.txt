@@ -1,0 +1,6 @@
+# signed 1 servers/LV.txt 2026-12-24T14:07:03Z 50 4aeb6bee8febc9ac0a0940fe53115d25 xLqUIS0y50JGcy59ZTZjyHjbgjIy2FLLCSgzI0+9Y9Xgqns+DukhaA6vmI6DmunJ5IWaDao3yVBA5DPn2j+hBg==
+ss://YWVzLTI1Ni1jZmI6VVRKQTU3eXBrMlhLUXBubQ@185.135.86.175:9033#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20612%20ms%20%C2%B7%202%20h%20%C2%B7%205.5%20Mbps
+vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw&sid=3893b2c91ed5b2e3&spx=%2F#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20672%20ms%20%C2%B7%206%20h%20%C2%B7%206.2%20Mbps
+vless://79b28231-8f35-4e74-a853-552ae56dce77@45.15.179.48:443?encryption=none&type=ws&host=lat1r.klen.team&path=%2Fassets%2Fchunk%2FZWkVxWhrR2jk&security=tls&sni=lat1r.klen.team&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%201261%20ms%20%C2%B7%202%20h%20%C2%B7%205.5%20Mbps
+ss://YWVzLTI1Ni1jZmI6a1NQbXZ3ZEZ6R01NVzVwWQ@185.135.86.175:9007#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20606%20ms%20%C2%B7%205.3%20Mbps
+vless://79b28231-8f35-4e74-a853-552ae56dce77@45.15.179.48:443?encryption=none&type=ws&host=lat1r.klen.team&path=%2Fassets%2Fchunk%2FZWkVxWhrR2jk&security=tls&sni=lat1r.klen.team&alpn=http%2F1.1&fp=firefox&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%201281%20ms%20%C2%B7%205.5%20Mbps

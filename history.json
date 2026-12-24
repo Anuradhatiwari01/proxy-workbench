@@ -1,0 +1,7 @@
+{"schema":1,"rows":[
+{"t":"2026-12-23T23:11:20Z","asked":8261,"opened":5685,"servers":2233,"proxies":433,"countries":56,"protocols":{"hysteria2":181,"ss":647,"trojan":78,"vless":835,"vmess":492},"proxy_kinds":{"http":375,"socks5":58}},
+{"t":"2026-12-24T04:15:36Z","asked":8463,"opened":5917,"servers":2197,"proxies":476,"countries":57,"protocols":{"hysteria2":193,"ss":664,"trojan":33,"vless":792,"vmess":515},"proxy_kinds":{"http":399,"socks5":77},"survival":{"tested":300,"alive":278}},
+{"t":"2026-12-24T06:15:55Z","asked":8601,"opened":5685,"servers":2195,"proxies":506,"countries":57,"protocols":{"hysteria2":178,"ss":648,"trojan":36,"vless":775,"vmess":558},"proxy_kinds":{"http":433,"socks5":73},"survival":{"tested":300,"alive":275}},
+{"t":"2026-12-24T12:24:34Z","asked":9045,"opened":6003,"servers":2193,"proxies":366,"countries":56,"protocols":{"hysteria2":167,"ss":677,"trojan":35,"vless":824,"vmess":490},"proxy_kinds":{"http":329,"socks5":37},"survival":{"tested":300,"alive":274}},
+{"t":"2026-12-24T14:07:01Z","asked":9064,"opened":5983,"servers":2187,"proxies":361,"countries":57,"protocols":{"hysteria2":179,"ss":683,"trojan":30,"vless":782,"vmess":513},"proxy_kinds":{"http":325,"socks5":36},"survival":{"tested":300,"alive":276}}
+]}
