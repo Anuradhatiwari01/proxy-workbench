@@ -4,33 +4,74 @@ The format follows Keep a Changelog and semantic versioning.
 
 ## [Unreleased]
 
+**Исправления**
+
+- **Прокси, которые подменяют сайты, больше не попадают в список.** Некоторые бесплатные прокси честно открывали страницы для проверки, а для Википедии, Steam и других сайтов показывали поддельный сертификат. Теперь список на сайте и поиск на телефоне сверяют сертификаты ещё четырёх известных сайтов и такие прокси отбрасывают.
+- **Кнопка «Скопировать» на странице «Шлюз» видна и в светлой теме.** Раньше надпись была белой на белом.
+- **Включённый переключатель снова зелёный.** В тёмной теме на странице «Интернет» он выглядел выключенным, а в светлой внутри него стояла лишняя стрелка.
+- **iPhone без компьютера одним нажатием.** На [странице серверов](https://proxyworkbench.com/servers.ru.html) ссылка **Hiddify** сама добавляет список страны в это приложение. [По шагам](docs/start/iphone-without-computer.ru.md)
+- **Hiddify обновляет наш список сам** каждые шесть часов.
+- **Сайт стал понятнее и полнее.** Каждая страница переработана для телефона, планшета и компьютера, инструкция для iPhone без компьютера есть на 24 языках, снимки в главных инструкциях на 12.
+- **Подсказки на странице «Для нейросетей»** переведены на все языки программы.
+- **Прокси в таблице Markdown.** Пример [markdown.py](examples/converters/markdown.py) превращает список прокси в таблицу с типом, адресом и портом.
+
+**Repairs**
+
+- **Proxies that forge websites no longer get into the list.** Some free proxies opened the test pages truly and showed a false certificate for Wikipedia, Steam and other sites. The list on the website and the search on the phone now compare the certificates of four more well-known sites and drop such proxies.
+- **The Copy button on the Gateway page is visible in the light theme too.** Its label was white on white.
+- **A switch that is on is green again.** On the page Internet it looked switched off in the dark theme, and in the light one it had a stray arrow inside.
+- **An iPhone without a computer, with one tap.** On the [servers page](https://proxyworkbench.com/servers.html) the link **Hiddify** adds the list of a country to that app by itself. [Step by step](docs/start/iphone-without-computer.md)
+- **Hiddify renews our list by itself** every six hours.
+- **The website is clearer and more complete.** Every page was reworked for phones, tablets and computers, the guide for an iPhone without a computer is in 24 languages, the pictures of the main guides in 12.
+- **The notes on the page For AI services** speak every language of the program.
+- **Proxies in a Markdown table.** The example [markdown.py](examples/converters/markdown.py) turns a list of proxies into a table with the type, address and port.
+
+## [4.1.1] — 2026-12-25
+
+**Исправления и новый сайт.**
+
+**Главное**
+
+- **Новый сайт и главная страница на GitHub.** Сайт сделан заново и открывается по адресу [proxyworkbench.com](https://proxyworkbench.com/index.ru.html), прежние ссылки сами ведут туда. Главная страница на GitHub тоже обновлена.
+- **«Скрывать мой адрес» не ошибается сервером.** Если соединение менялось ровно в тот миг, когда программа проверяла новый сервер, ответ другого сервера мог достаться новому. Теперь такой ответ отбрасывается, и сервер спрашивают ещё раз.
+- **Windows: занятый файл не мешает.** Антивирус или другая программа на долю секунды занимает файл. Раньше из-за этого могло не сохраниться изменение или не завершиться обновление. Теперь программа пробует ещё раз.
 - **Разрешение больше не теряется.** Если разрешить публичные серверы в ту секунду, когда поиск уже заканчивался ни с чем, программа для компьютера сразу ищет снова. Раньше приходилось нажимать кнопку ещё раз.
 - **Больше банков под защитой.** Адрес программы для ваших скриптов и браузеров, `127.0.0.1:8899`, не пускает через чужие бесплатные прокси ещё 55 адресов банков Германии, Испании, Италии, Польши, Франции и Японии. [Список](docs/vpn/finance-domain-sources.md)
+- **Условия использования.** Новая страница [простыми словами](docs/terms.ru.md) говорит, чьи это серверы, кто за что отвечает и куда писать. Ссылка есть в программе, в приложении и внизу сайта.
+
+**Остальное**
+
+- **Страница «Купить свой VPN»** открывается на языке программы, а не только на русском и английском.
+- **Окошко расширения для групп прокси** говорит по-английски, а в русском браузере по-русски.
+- **Проверка файлов для устройств не ошибается на старте.** Программа, которая ещё запускалась, изредка получала отметку «нет ответа». Теперь её сразу спрашивают ещё раз.
+- **Инструкции понятнее.** Двенадцать главных страниц сразу говорят, для чего они, и не пропускают шагов. Переводы на 22 языка сверены с английским текстом, неверные названия кнопок и одно неверное предупреждение исправлены.
+- **Можно убрать свой сервер из нашего списка.** Если хозяин сервера попросит, адрес больше не попадёт в список, который публикует проект.
 - **Прокси для Telegram.** Пример [telegram.py](examples/converters/telegram.py) превращает список SOCKS5 в ссылки, которые Telegram открывает сам. Настройки для Home Assistant переведены на хинди.
 - **Прокси для Xray.** Пример [xray.py](examples/converters/xray.py) превращает список прокси HTTP и SOCKS5 в настройки для Xray.
-- **Прокси в таблице Markdown.** Пример [markdown.py](examples/converters/markdown.py) превращает список прокси в таблицу с типом, адресом и портом.
-- **Проверка файлов для устройств не ошибается на старте.** Программа, которая ещё запускалась, изредка получала отметку «нет ответа». Теперь её сразу спрашивают ещё раз.
-- **Страница «Купить свой VPN»** открывается на языке программы, а не только на русском и английском.
-- **Windows: занятый файл не мешает.** Антивирус или другая программа на долю секунды занимает файл. Раньше из-за этого могло не сохраниться изменение или не завершиться обновление. Теперь программа пробует ещё раз.
-- **Окошко расширения для групп прокси** говорит по-английски, а в русском браузере по-русски.
-- **Инструкции понятнее.** Двенадцать главных страниц сразу говорят, для чего они, и не пропускают шагов. Переводы на 22 языка сверены с английским текстом, неверные названия кнопок и одно неверное предупреждение исправлены.
-- **Условия использования.** Новая страница [простыми словами](docs/terms.ru.md) говорит, чьи это серверы, кто за что отвечает и куда писать. Ссылка есть в программе, в приложении и внизу сайта.
-- **Можно убрать свой сервер из нашего списка.** Если хозяин сервера попросит, адрес больше не попадёт в список, который публикует проект.
-- **«Скрывать мой адрес» не ошибается сервером.** Если соединение менялось ровно в тот миг, когда программа проверяла новый сервер, ответ другого сервера мог достаться новому. Теперь такой ответ отбрасывается, и сервер спрашивают ещё раз.
+- **Загрузка файлов через местный шлюз.** Новое [руководство](docs/gateway/download-tools.md) показывает, как пустить `wget`, `curl`, `aria2` и `yt-dlp` через адрес программы и не оставлять пароль в строке запуска.
 - **Больше примеров.** [Ruby и Selenium](docs/automation/clients-other-languages.md) через местный шлюз, [предупреждения для Prometheus](integrations/grafana/README.md#alerts) и [список всех примеров](examples/README.md). Для перевода на китайский есть [словарик](docs/development/glossary/zh.md).
+
+**Repairs and a new website.**
+
+**The main things**
+
+- **A new website and front page on GitHub.** The website is new and stands on [proxyworkbench.com](https://proxyworkbench.com/) (old links lead there by themselves). The front page on GitHub is new as well.
+- **“Hide my address” does not mix servers up.** When the connection changed in the very moment in which the app checked a new server, the new one could get the answer of another. Such an answer is thrown away now and the server is asked again.
+- **Windows: a file that is held is no obstacle.** An antivirus or another program holds a file for a fraction of a second. Before, a change could stay unsaved or an update unfinished because of it. The program tries again now.
 - **A permission is no longer lost.** If you allow public servers in the very second when a search is ending with nothing, the computer program looks again at once. Before, you had to press the button once more.
 - **More banks are protected.** The address of the program for your scripts and browsers, `127.0.0.1:8899`, keeps 55 more bank addresses in France, Germany, Italy, Japan, Poland and Spain away from the free proxies of strangers. [The list](docs/vpn/finance-domain-sources.md)
+- **Terms of use.** A new page says [in plain words](docs/terms.md) whose servers these are, who answers for what and where to write. The app, the phone app and the site link to it.
+
+**The rest**
+
+- **The page “Buy your own VPN”** opens in the language of the program, not only in Russian and English.
+- **The popup of the extension for groups of proxies** speaks English, and Russian in a Russian browser.
+- **The check of files for devices is not wrong at the start.** A program that was still starting sometimes got the mark “no answer”. It is asked again at once now.
+- **Clearer guides.** The twelve most important pages say at once what they are for and skip no step. The translations into 22 languages were compared with the English text, wrong names of buttons and one wrong warning are corrected.
+- **Your server can leave our list.** When the owner of a server asks for it, the address no longer enters the list that the project publishes.
 - **Proxies for Telegram.** The example [telegram.py](examples/converters/telegram.py) turns a list of SOCKS5 proxies into links that Telegram opens by itself. The options for Home Assistant are translated into Hindi.
 - **Proxies for Xray.** The example [xray.py](examples/converters/xray.py) turns a list of HTTP and SOCKS5 proxies into a config for Xray.
-- **Proxies in a Markdown table.** The example [markdown.py](examples/converters/markdown.py) turns a list of proxies into a table with the type, address and port.
-- **The check of files for devices is not wrong at the start.** A program that was still starting sometimes got the mark “no answer”. It is asked again at once now.
-- **The page “Buy your own VPN”** opens in the language of the program, not only in Russian and English.
-- **Windows: a file that is held is no obstacle.** An antivirus or another program holds a file for a fraction of a second. Before, a change could stay unsaved or an update unfinished because of it. The program tries again now.
-- **The popup of the extension for groups of proxies** speaks English, and Russian in a Russian browser.
-- **Clearer guides.** The twelve most important pages say at once what they are for and skip no step. The translations into 22 languages were compared with the English text, wrong names of buttons and one wrong warning are corrected.
-- **Terms of use.** A new page says [in plain words](docs/terms.md) whose servers these are, who answers for what and where to write. The app, the phone app and the site link to it.
-- **Your server can leave our list.** When the owner of a server asks for it, the address no longer enters the list that the project publishes.
-- **“Hide my address” does not mix servers up.** When the connection changed in the very moment in which the app checked a new server, the new one could get the answer of another. Such an answer is thrown away now and the server is asked again.
+- **Download helpers through the local gateway.** A new [guide](docs/gateway/download-tools.md) shows how to send `wget`, `curl`, `aria2` and `yt-dlp` through the address of the program without leaving the password in the command line.
 - **More examples.** [Ruby and Selenium](docs/automation/clients-other-languages.md) through the local gateway, [alerts for Prometheus](integrations/grafana/README.md#alerts) and [a list of all examples](examples/README.md). Translators of Chinese have [a glossary](docs/development/glossary/zh.md).
 
 ## [4.1.0] — 2026-12-24
